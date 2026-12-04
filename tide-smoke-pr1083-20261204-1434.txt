@@ -1,0 +1,1 @@
+Disposable Tide smoke fixture for PR #1083.
