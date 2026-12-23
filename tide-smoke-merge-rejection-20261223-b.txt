@@ -1,0 +1,1 @@
+Tide test fixture B: the approved PR can merge after GitHub rejects fixture A.
